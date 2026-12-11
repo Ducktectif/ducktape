@@ -4,7 +4,7 @@ Descarga el audio (MP3, M4A, WAV, FLAC) o el vídeo (MP4) de enlaces de YouTube.
 
 ## Instalar
 
-1. Descarga `DuckTape-x.y.z-Setup.exe` de la [última versión](https://github.com/patotective43-glitch/ducktape/releases/latest).
+1. Descarga `DuckTape-x.y.z-Setup.exe` de la [última versión](https://github.com/Ducktectif/ducktape/releases/latest).
 2. Ábrelo. Si Windows avisa con «Windows protegió su PC», pulsa **Más información** y luego **Ejecutar de todas formas** (el instalador no está firmado con certificado de pago).
 3. La primera vez que se abre, la app descarga sus componentes (yt-dlp, ffmpeg y deno, unos 200 MB). Solo pasa una vez.
 

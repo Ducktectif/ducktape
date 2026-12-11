@@ -6,7 +6,7 @@ VERSION = "1.0.0"
 
 # Repo de GitHub donde se publican las versiones. La app consulta su última
 # release para saber si hay actualización.
-GITHUB_REPO = "patotective43-glitch/ducktape"
+GITHUB_REPO = "Ducktectif/ducktape"
 
 DATA_DIR = Path(os.environ.get("LOCALAPPDATA") or Path.home()) / APP_NAME
 BIN_DIR = DATA_DIR / "bin"
